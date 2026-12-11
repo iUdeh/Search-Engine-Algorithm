@@ -76,22 +76,3 @@ Detailed Analysis – Shows scores, top results, and categories
 Compare Queries – Compare results across multiple queries
 
 Exit – Quit the test suite
-
-Example Validation Output
-
-Sample run of validation mode (top 10 results per query):
-
-🧪 SEARCH VALIDATION RESULTS
-================================================================================
-         query  status                      top_3_categories                        issues
-     air fryer  ✅ PASS            [kitchen, microwaves]                          None
-         chair  ✅ PASS [furniture, chairs, office desks]                          None
-           wig  ✅ PASS      [wigs and weaves, hair]                          None
-         samba ⚠️ FAIL          [male shoes, electronics] Contamination: electronics
-         jeans  ✅ PASS                             [fashion, trousers]                          None
-solar inverter  ✅ PASS                           [inverters, electronics]                          None
-        fridge  ✅ PASS                       [refrigerators, electronics]                          None
-        iphone  ✅ PASS                             [iphones]                          None
-================================================================================
-📊 Results: 7/8 passed (88%)
-================================================================================
